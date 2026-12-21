@@ -12,7 +12,7 @@
     "province": "Tokyo",
     "city": "Nishikyo"
   },
-  "current_rank": "Sekiwake",
+  "current_rank": "Komusubi",
   "highest_rank": "Sekiwake",
   "birth_date": "2005-02-22",
   "height_cm": 177.0,
@@ -25,6 +25,14 @@
     "primary": "Pusher-Thruster"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Komusubi",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

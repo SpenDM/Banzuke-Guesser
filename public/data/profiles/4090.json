@@ -2,8 +2,8 @@
   "rikishi_id": 4090,
   "profile_url": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4090/",
   "photo_url": "https://www.sumo.or.jp/img/sumo_data/rikishi/270x474/20210034.jpg",
-  "shikona": "Osanai",
-  "shikona_ja": "長内",
+  "shikona": "Asanotsuru",
+  "shikona_ja": "朝乃鶴",
   "real_name": "Koju Osanai",
   "stable": "Takasago",
   "birthplace": {
@@ -12,7 +12,7 @@
     "province": "Aomori",
     "city": "Tsuruta"
   },
-  "current_rank": "Makushita #11",
+  "current_rank": "Makushita #8",
   "highest_rank": "Makushita #5",
   "birth_date": "1999-03-01",
   "height_cm": 178.0,
@@ -27,6 +27,14 @@
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #8",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

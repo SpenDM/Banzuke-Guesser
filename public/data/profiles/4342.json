@@ -1,0 +1,104 @@
+{
+  "rikishi_id": 4342,
+  "profile_url": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4342/",
+  "photo_url": "https://www.sumo.or.jp/img/sumo_data/rikishi/270x474/20250045.jpg",
+  "shikona": "Tatsubayama",
+  "shikona_ja": "龍葉山",
+  "real_name": "Munkh Erdene Buyantogtokh",
+  "stable": "Tokitsukaze",
+  "birthplace": {
+    "flag": "🇲🇳",
+    "country": "Mongolia",
+    "province": null,
+    "city": null
+  },
+  "current_rank": "Makushita #8",
+  "highest_rank": "Makushita #8",
+  "birth_date": "2005-06-29",
+  "height_cm": 189.0,
+  "weight_kg": 162.3,
+  "signature_maneuvers": [
+    "migi-yotsu",
+    "yori"
+  ],
+  "style": {
+    "weight_class": "Mid-weight",
+    "primary": "Grappler"
+  },
+  "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #8",
+      "record": "0-0",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "November",
+      "division": "Makushita",
+      "rank": "Makushita #25",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "September",
+      "division": "Makushita",
+      "rank": "Makushita #32",
+      "record": "4-3",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "July",
+      "division": "Makushita",
+      "rank": "Makushita #23",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "May",
+      "division": "Makushita",
+      "rank": "Makushita #39",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "March",
+      "division": "Sandanme",
+      "rank": "Sandanme #17",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "January",
+      "division": "Sandanme",
+      "rank": "Sandanme #72",
+      "record": "6-0-1",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "November",
+      "division": "Jonidan",
+      "rank": "Jonidan #11",
+      "record": "4-2-1",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "September",
+      "division": "Jonokuchi",
+      "rank": "Jonokuchi #24",
+      "record": "7-0",
+      "achievements": [
+        "🏆 Yusho"
+      ]
+    }
+  ]
+}

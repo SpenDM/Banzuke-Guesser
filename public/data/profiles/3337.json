@@ -12,7 +12,7 @@
     "province": "Kagoshima",
     "city": "Setouchi"
   },
-  "current_rank": "Juryo #13",
+  "current_rank": "Makushita #2",
   "highest_rank": "Sekiwake",
   "birth_date": "1995-07-24",
   "height_cm": 178.0,
@@ -26,6 +26,14 @@
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #2",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

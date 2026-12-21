@@ -2,8 +2,8 @@
   "rikishi_id": 3939,
   "profile_url": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/3939/",
   "photo_url": "https://www.sumo.or.jp/img/sumo_data/rikishi/270x474/20190026.jpg",
-  "shikona": "Kitanowaka",
-  "shikona_ja": "北の若",
+  "shikona": "Kitanofuji",
+  "shikona_ja": "北の富士",
   "real_name": "Daisuke Saito",
   "stable": "Hakkaku",
   "birthplace": {
@@ -12,8 +12,8 @@
     "province": "Yamagata",
     "city": "Sakata"
   },
-  "current_rank": "Maegashira #15",
-  "highest_rank": "Maegashira #14",
+  "current_rank": "Maegashira #12",
+  "highest_rank": "Maegashira #12",
   "birth_date": "2000-11-12",
   "height_cm": 191.0,
   "weight_kg": 159.0,
@@ -28,6 +28,14 @@
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Maegashira #12",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

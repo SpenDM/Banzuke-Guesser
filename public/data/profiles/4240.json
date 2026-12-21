@@ -1,0 +1,173 @@
+{
+  "rikishi_id": 4240,
+  "profile_url": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4240/",
+  "photo_url": "https://www.sumo.or.jp/img/sumo_data/rikishi/270x474/20240004.jpg",
+  "shikona": "Daimasakari",
+  "shikona_ja": "大斧",
+  "real_name": "Ayato Onozawa",
+  "stable": "Oitekaze",
+  "birthplace": {
+    "flag": "🇯🇵",
+    "country": "Japan",
+    "province": "Saitama",
+    "city": "Iruma"
+  },
+  "current_rank": "Makushita #15",
+  "highest_rank": "Makushita #15",
+  "birth_date": "2005-05-01",
+  "height_cm": 169.0,
+  "weight_kg": 156.4,
+  "signature_maneuvers": [],
+  "style": {
+    "weight_class": "Mid-weight",
+    "primary": "All-Rounder"
+  },
+  "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #15",
+      "record": "0-0",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "November",
+      "division": "Makushita",
+      "rank": "Makushita #42",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "September",
+      "division": "Makushita",
+      "rank": "Makushita #35",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "July",
+      "division": "Makushita",
+      "rank": "Makushita #19",
+      "record": "2-5",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "May",
+      "division": "Makushita",
+      "rank": "Makushita #32",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "March",
+      "division": "Sandanme",
+      "rank": "Sandanme #6",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #42",
+      "record": "2-5",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "November",
+      "division": "Makushita",
+      "rank": "Makushita #34",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "September",
+      "division": "Makushita",
+      "rank": "Makushita #55",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "July",
+      "division": "Makushita",
+      "rank": "Makushita #43",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "May",
+      "division": "Makushita",
+      "rank": "Makushita #54",
+      "record": "4-3",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "March",
+      "division": "Makushita",
+      "rank": "Makushita #22",
+      "record": "1-6",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "January",
+      "division": "Sandanme",
+      "rank": "Sandanme #32",
+      "record": "7-0",
+      "achievements": [
+        "🏆 Yusho"
+      ]
+    },
+    {
+      "year": 2024,
+      "tournament": "November",
+      "division": "Sandanme",
+      "rank": "Sandanme #15",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "September",
+      "division": "Sandanme",
+      "rank": "Sandanme #41",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "July",
+      "division": "Jonidan",
+      "rank": "Jonidan #11",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "May",
+      "division": "Jonidan",
+      "rank": "Jonidan #51",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "March",
+      "division": "Jonokuchi",
+      "rank": "Jonokuchi #8",
+      "record": "5-2",
+      "achievements": []
+    }
+  ]
+}

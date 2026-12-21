@@ -12,7 +12,7 @@
     "province": "Kagoshima",
     "city": "Amami"
   },
-  "current_rank": "Makushita #1",
+  "current_rank": "Makushita #11",
   "highest_rank": "Makushita #1",
   "birth_date": "2000-08-22",
   "height_cm": 192.0,
@@ -26,6 +26,14 @@
     "primary": "Pusher-Thruster"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #11",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

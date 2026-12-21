@@ -12,7 +12,7 @@
     "province": "Fukushima",
     "city": "Fukushima"
   },
-  "current_rank": "Maegashira #7",
+  "current_rank": "Komusubi",
   "highest_rank": "Sekiwake",
   "birth_date": "1993-10-05",
   "height_cm": 186.0,
@@ -22,10 +22,18 @@
     "yori"
   ],
   "style": {
-    "weight_class": "Light-weight",
+    "weight_class": "Mid-weight",
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Komusubi",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

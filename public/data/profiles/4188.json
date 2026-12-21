@@ -1,0 +1,225 @@
+{
+  "rikishi_id": 4188,
+  "profile_url": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4188/",
+  "photo_url": "https://www.sumo.or.jp/img/sumo_data/rikishi/270x474/20230005.jpg",
+  "shikona": "Kobayashi",
+  "shikona_ja": "小林",
+  "real_name": "Arashi Kobayashi",
+  "stable": "Kasugano",
+  "birthplace": {
+    "flag": "🇯🇵",
+    "country": "Japan",
+    "province": "Saitama",
+    "city": "Iruma"
+  },
+  "current_rank": "Makushita #7",
+  "highest_rank": "Makushita #7",
+  "birth_date": "2004-05-07",
+  "height_cm": 179.0,
+  "weight_kg": 145.0,
+  "signature_maneuvers": [
+    "oshi"
+  ],
+  "style": {
+    "weight_class": "Light-weight",
+    "primary": "Pusher-Thruster"
+  },
+  "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #7",
+      "record": "0-0",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "November",
+      "division": "Makushita",
+      "rank": "Makushita #23",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "September",
+      "division": "Sandanme",
+      "rank": "Sandanme #37",
+      "record": "7-0",
+      "achievements": [
+        "🏆 Yusho"
+      ]
+    },
+    {
+      "year": 2026,
+      "tournament": "July",
+      "division": "Jonidan",
+      "rank": "Jonidan #19",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "May",
+      "division": "Jonidan",
+      "rank": "Jonidan #100",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "March",
+      "division": "Jonidan",
+      "rank": "Jonidan #45",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2026,
+      "tournament": "January",
+      "division": "Sandanme",
+      "rank": "Sandanme #65",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "November",
+      "division": "Sandanme",
+      "rank": "Sandanme #5",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "September",
+      "division": "Makushita",
+      "rank": "Makushita #25",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "July",
+      "division": "Sandanme",
+      "rank": "Sandanme #42",
+      "record": "7-0",
+      "achievements": [
+        "🏆 Yusho"
+      ]
+    },
+    {
+      "year": 2025,
+      "tournament": "May",
+      "division": "Jonidan",
+      "rank": "Jonidan #24",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "March",
+      "division": "Jonokuchi",
+      "rank": "Jonokuchi #3",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2025,
+      "tournament": "January",
+      "division": "Jonokuchi",
+      "rank": "Jonokuchi #3",
+      "record": "2-0-5",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "November",
+      "division": "Jonidan",
+      "rank": "Jonidan #42",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "September",
+      "division": "Sandanme",
+      "rank": "Sandanme #71",
+      "record": "0-0-7",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "July",
+      "division": "Sandanme",
+      "rank": "Sandanme #21",
+      "record": "0-1-6",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "May",
+      "division": "Sandanme",
+      "rank": "Sandanme #33",
+      "record": "4-3",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "March",
+      "division": "Sandanme",
+      "rank": "Sandanme #17",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2024,
+      "tournament": "January",
+      "division": "Sandanme",
+      "rank": "Sandanme #30",
+      "record": "4-2-1",
+      "achievements": []
+    },
+    {
+      "year": 2023,
+      "tournament": "November",
+      "division": "Sandanme",
+      "rank": "Sandanme #16",
+      "record": "3-4",
+      "achievements": []
+    },
+    {
+      "year": 2023,
+      "tournament": "September",
+      "division": "Sandanme",
+      "rank": "Sandanme #70",
+      "record": "6-1",
+      "achievements": []
+    },
+    {
+      "year": 2023,
+      "tournament": "July",
+      "division": "Jonidan",
+      "rank": "Jonidan #17",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2023,
+      "tournament": "May",
+      "division": "Jonidan",
+      "rank": "Jonidan #63",
+      "record": "5-2",
+      "achievements": []
+    },
+    {
+      "year": 2023,
+      "tournament": "March",
+      "division": "Jonokuchi",
+      "rank": "Jonokuchi #14",
+      "record": "5-2",
+      "achievements": []
+    }
+  ]
+}

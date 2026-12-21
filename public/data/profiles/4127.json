@@ -12,7 +12,7 @@
     "province": "Kanagawa",
     "city": "Asao"
   },
-  "current_rank": "Makushita #10",
+  "current_rank": "Makushita #15",
   "highest_rank": "Makushita #10",
   "birth_date": "2003-06-20",
   "height_cm": 185.0,
@@ -26,6 +26,14 @@
     "primary": "Pusher-Thruster"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #15",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

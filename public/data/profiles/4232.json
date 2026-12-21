@@ -12,8 +12,8 @@
     "province": null,
     "city": "Bayankhongor"
   },
-  "current_rank": "Maegashira #16",
-  "highest_rank": "Maegashira #16",
+  "current_rank": "Maegashira #14",
+  "highest_rank": "Maegashira #14",
   "birth_date": "2000-04-04",
   "height_cm": 183.0,
   "weight_kg": 165.0,
@@ -27,6 +27,14 @@
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Maegashira #14",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

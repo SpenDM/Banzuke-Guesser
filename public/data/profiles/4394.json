@@ -12,8 +12,8 @@
     "province": null,
     "city": null
   },
-  "current_rank": "Makushita #11",
-  "highest_rank": "Makushita #11",
+  "current_rank": "Makushita #1",
+  "highest_rank": "Makushita #1",
   "birth_date": "2003-07-09",
   "height_cm": 185.0,
   "weight_kg": 119.5,
@@ -23,6 +23,14 @@
     "primary": "All-Rounder"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makushita",
+      "rank": "Makushita #1",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

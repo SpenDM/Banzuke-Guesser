@@ -12,7 +12,7 @@
     "province": "Tokyo",
     "city": "Koto"
   },
-  "current_rank": "Maegashira #10",
+  "current_rank": "Maegashira #7",
   "highest_rank": "Sekiwake",
   "birth_date": "2000-02-14",
   "height_cm": 192.0,
@@ -26,6 +26,14 @@
     "primary": "Pusher-Thruster"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Maegashira #7",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

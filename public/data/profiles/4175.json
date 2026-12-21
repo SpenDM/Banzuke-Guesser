@@ -12,8 +12,8 @@
     "province": null,
     "city": "Ulaanbaatar"
   },
-  "current_rank": "Maegashira #11",
-  "highest_rank": "Maegashira #8",
+  "current_rank": "Maegashira #4",
+  "highest_rank": "Maegashira #4",
   "birth_date": "1999-01-08",
   "height_cm": 185.0,
   "weight_kg": 157.0,
@@ -26,6 +26,14 @@
     "primary": "Grappler"
   },
   "history": [
+    {
+      "year": 2027,
+      "tournament": "January",
+      "division": "Makuuchi",
+      "rank": "Maegashira #4",
+      "record": "0-0",
+      "achievements": []
+    },
     {
       "year": 2026,
       "tournament": "November",

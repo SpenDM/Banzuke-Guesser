@@ -1,0 +1,811 @@
+{
+  "id": "202701",
+  "name": "January 2027",
+  "banzuke_date": "2026-12-21",
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-24",
+  "source": "sumo.or.jp",
+  "fetched_at": "2026-12-21T10:23:31+00:00",
+  "rikishi": [
+    {
+      "key": "onosato",
+      "name": "Onosato",
+      "rank": "Y",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 4227
+    },
+    {
+      "key": "hoshoryu",
+      "name": "Hoshoryu",
+      "rank": "Y",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 3842
+    },
+    {
+      "key": "kirishima",
+      "name": "Kirishima",
+      "rank": "O",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 3622
+    },
+    {
+      "key": "kotozakura",
+      "name": "Kotozakura",
+      "rank": "O",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 3661
+    },
+    {
+      "key": "aonishiki",
+      "name": "Aonishiki",
+      "rank": "O",
+      "num": 2,
+      "side": "E",
+      "rikishi_id": 4230
+    },
+    {
+      "key": "atamifuji",
+      "name": "Atamifuji",
+      "rank": "S",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 4055
+    },
+    {
+      "key": "asanoyama",
+      "name": "Asanoyama",
+      "rank": "S",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 3682
+    },
+    {
+      "key": "fujinokawa",
+      "name": "Fujinokawa",
+      "rank": "K",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 4191
+    },
+    {
+      "key": "wakamotoharu",
+      "name": "Wakamotoharu",
+      "rank": "K",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 3371
+    },
+    {
+      "key": "fujiryoga",
+      "name": "Fujiryoga",
+      "rank": "M",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 4336
+    },
+    {
+      "key": "yoshinofuji",
+      "name": "Yoshinofuji",
+      "rank": "M",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 4279
+    },
+    {
+      "key": "kinbozan",
+      "name": "Kinbozan",
+      "rank": "M",
+      "num": 2,
+      "side": "E",
+      "rikishi_id": 4112
+    },
+    {
+      "key": "fujiseiun",
+      "name": "Fujiseiun",
+      "rank": "M",
+      "num": 2,
+      "side": "W",
+      "rikishi_id": 4093
+    },
+    {
+      "key": "roga",
+      "name": "Roga",
+      "rank": "M",
+      "num": 3,
+      "side": "E",
+      "rikishi_id": 3907
+    },
+    {
+      "key": "gonoyama",
+      "name": "Gonoyama",
+      "rank": "M",
+      "num": 3,
+      "side": "W",
+      "rikishi_id": 4079
+    },
+    {
+      "key": "ura",
+      "name": "Ura",
+      "rank": "M",
+      "num": 4,
+      "side": "E",
+      "rikishi_id": 3616
+    },
+    {
+      "key": "asahakuryu",
+      "name": "Asahakuryu",
+      "rank": "M",
+      "num": 4,
+      "side": "W",
+      "rikishi_id": 4175
+    },
+    {
+      "key": "kotoshoho",
+      "name": "Kotoshoho",
+      "rank": "M",
+      "num": 5,
+      "side": "E",
+      "rikishi_id": 3840
+    },
+    {
+      "key": "churanoumi",
+      "name": "Churanoumi",
+      "rank": "M",
+      "num": 5,
+      "side": "W",
+      "rikishi_id": 3711
+    },
+    {
+      "key": "takanosho",
+      "name": "Takanosho",
+      "rank": "M",
+      "num": 6,
+      "side": "E",
+      "rikishi_id": 3265
+    },
+    {
+      "key": "hakunofuji",
+      "name": "Hakunofuji",
+      "rank": "M",
+      "num": 6,
+      "side": "W",
+      "rikishi_id": 4187
+    },
+    {
+      "key": "oho",
+      "name": "Oho",
+      "rank": "M",
+      "num": 7,
+      "side": "E",
+      "rikishi_id": 3844
+    },
+    {
+      "key": "nishikifuji",
+      "name": "Nishikifuji",
+      "rank": "M",
+      "num": 7,
+      "side": "W",
+      "rikishi_id": 3742
+    },
+    {
+      "key": "kotoeiho",
+      "name": "Kotoeiho",
+      "rank": "M",
+      "num": 8,
+      "side": "E",
+      "rikishi_id": 4120
+    },
+    {
+      "key": "takerufuji",
+      "name": "Takerufuji",
+      "rank": "M",
+      "num": 8,
+      "side": "W",
+      "rikishi_id": 4171
+    },
+    {
+      "key": "ichiyamamoto",
+      "name": "Ichiyamamoto",
+      "rank": "M",
+      "num": 9,
+      "side": "E",
+      "rikishi_id": 3753
+    },
+    {
+      "key": "daieisho",
+      "name": "Daieisho",
+      "rank": "M",
+      "num": 9,
+      "side": "W",
+      "rikishi_id": 3376
+    },
+    {
+      "key": "tamawashi",
+      "name": "Tamawashi",
+      "rank": "M",
+      "num": 10,
+      "side": "E",
+      "rikishi_id": 2629
+    },
+    {
+      "key": "oshoma",
+      "name": "Oshoma",
+      "rank": "M",
+      "num": 10,
+      "side": "W",
+      "rikishi_id": 4108
+    },
+    {
+      "key": "hiradoumi",
+      "name": "Hiradoumi",
+      "rank": "M",
+      "num": 11,
+      "side": "E",
+      "rikishi_id": 3705
+    },
+    {
+      "key": "toshinofuji",
+      "name": "Toshinofuji",
+      "rank": "M",
+      "num": 11,
+      "side": "W",
+      "rikishi_id": 4243
+    },
+    {
+      "key": "takayasu",
+      "name": "Takayasu",
+      "rank": "M",
+      "num": 12,
+      "side": "E",
+      "rikishi_id": 2775
+    },
+    {
+      "key": "kitanofuji",
+      "name": "Kitanofuji",
+      "rank": "M",
+      "num": 12,
+      "side": "W",
+      "rikishi_id": 3939
+    },
+    {
+      "key": "dewanoryu",
+      "name": "Dewanoryu",
+      "rank": "M",
+      "num": 13,
+      "side": "E",
+      "rikishi_id": 3983
+    },
+    {
+      "key": "wakatakakage",
+      "name": "Wakatakakage",
+      "rank": "M",
+      "num": 13,
+      "side": "W",
+      "rikishi_id": 3761
+    },
+    {
+      "key": "tobizaru",
+      "name": "Tobizaru",
+      "rank": "M",
+      "num": 14,
+      "side": "E",
+      "rikishi_id": 3594
+    },
+    {
+      "key": "kyokukaiyu",
+      "name": "Kyokukaiyu",
+      "rank": "M",
+      "num": 14,
+      "side": "W",
+      "rikishi_id": 4232
+    },
+    {
+      "key": "abi",
+      "name": "Abi",
+      "rank": "M",
+      "num": 15,
+      "side": "E",
+      "rikishi_id": 3485
+    },
+    {
+      "key": "kazekeno",
+      "name": "Kazekeno",
+      "rank": "M",
+      "num": 15,
+      "side": "W",
+      "rikishi_id": 4158
+    },
+    {
+      "key": "arashifuji",
+      "name": "Arashifuji",
+      "rank": "M",
+      "num": 16,
+      "side": "E",
+      "rikishi_id": 4267
+    },
+    {
+      "key": "chiyoshoma",
+      "name": "Chiyoshoma",
+      "rank": "M",
+      "num": 16,
+      "side": "W",
+      "rikishi_id": 3207
+    },
+    {
+      "key": "asahifuji",
+      "name": "Asahifuji",
+      "rank": "M",
+      "num": 17,
+      "side": "E",
+      "rikishi_id": 4358
+    },
+    {
+      "key": "nabatame",
+      "name": "Nabatame",
+      "rank": "J",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 3988
+    },
+    {
+      "key": "tokihayate",
+      "name": "Tokihayate",
+      "rank": "J",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 3933
+    },
+    {
+      "key": "asasuiryu",
+      "name": "Asasuiryu",
+      "rank": "J",
+      "num": 2,
+      "side": "E",
+      "rikishi_id": 4285
+    },
+    {
+      "key": "asakoryu",
+      "name": "Asakoryu",
+      "rank": "J",
+      "num": 2,
+      "side": "W",
+      "rikishi_id": 4101
+    },
+    {
+      "key": "enho",
+      "name": "Enho",
+      "rank": "J",
+      "num": 3,
+      "side": "E",
+      "rikishi_id": 3803
+    },
+    {
+      "key": "kagayaki",
+      "name": "Kagayaki",
+      "rank": "J",
+      "num": 3,
+      "side": "W",
+      "rikishi_id": 3255
+    },
+    {
+      "key": "onokatsu",
+      "name": "Onokatsu",
+      "rank": "J",
+      "num": 4,
+      "side": "E",
+      "rikishi_id": 4231
+    },
+    {
+      "key": "shishi",
+      "name": "Shishi",
+      "rank": "J",
+      "num": 4,
+      "side": "W",
+      "rikishi_id": 3990
+    },
+    {
+      "key": "wakanosho",
+      "name": "Wakanosho",
+      "rank": "J",
+      "num": 5,
+      "side": "E",
+      "rikishi_id": 4121
+    },
+    {
+      "key": "tanji",
+      "name": "Tanji",
+      "rank": "J",
+      "num": 5,
+      "side": "W",
+      "rikishi_id": 4142
+    },
+    {
+      "key": "daiseizan",
+      "name": "Daiseizan",
+      "rank": "J",
+      "num": 6,
+      "side": "E",
+      "rikishi_id": 4116
+    },
+    {
+      "key": "shodai",
+      "name": "Shodai",
+      "rank": "J",
+      "num": 6,
+      "side": "W",
+      "rikishi_id": 3521
+    },
+    {
+      "key": "tamashoho",
+      "name": "Tamashoho",
+      "rank": "J",
+      "num": 7,
+      "side": "E",
+      "rikishi_id": 3367
+    },
+    {
+      "key": "kayo",
+      "name": "Kayo",
+      "rank": "J",
+      "num": 7,
+      "side": "W",
+      "rikishi_id": 4165
+    },
+    {
+      "key": "midorifuji",
+      "name": "Midorifuji",
+      "rank": "J",
+      "num": 8,
+      "side": "E",
+      "rikishi_id": 3743
+    },
+    {
+      "key": "tohakuryu",
+      "name": "Tohakuryu",
+      "rank": "J",
+      "num": 8,
+      "side": "W",
+      "rikishi_id": 3969
+    },
+    {
+      "key": "shonannoumi",
+      "name": "Shonannoumi",
+      "rank": "J",
+      "num": 9,
+      "side": "E",
+      "rikishi_id": 3553
+    },
+    {
+      "key": "tokifudo",
+      "name": "Tokifudo",
+      "rank": "J",
+      "num": 9,
+      "side": "W",
+      "rikishi_id": 3927
+    },
+    {
+      "key": "mitakeumi",
+      "name": "Mitakeumi",
+      "rank": "J",
+      "num": 10,
+      "side": "E",
+      "rikishi_id": 3620
+    },
+    {
+      "key": "ryuden",
+      "name": "Ryuden",
+      "rank": "J",
+      "num": 10,
+      "side": "W",
+      "rikishi_id": 2890
+    },
+    {
+      "key": "hitoshi",
+      "name": "Hitoshi",
+      "rank": "J",
+      "num": 11,
+      "side": "E",
+      "rikishi_id": 4095
+    },
+    {
+      "key": "tomokaze",
+      "name": "Tomokaze",
+      "rank": "J",
+      "num": 11,
+      "side": "W",
+      "rikishi_id": 3818
+    },
+    {
+      "key": "mudoho",
+      "name": "Mudoho",
+      "rank": "J",
+      "num": 12,
+      "side": "E",
+      "rikishi_id": 3984
+    },
+    {
+      "key": "oikari",
+      "name": "Oikari",
+      "rank": "J",
+      "num": 12,
+      "side": "W",
+      "rikishi_id": 4302
+    },
+    {
+      "key": "kazuma",
+      "name": "Kazuma",
+      "rank": "J",
+      "num": 13,
+      "side": "E",
+      "rikishi_id": 4287
+    },
+    {
+      "key": "sadanoumi",
+      "name": "Sadanoumi",
+      "rank": "J",
+      "num": 13,
+      "side": "W",
+      "rikishi_id": 2565
+    },
+    {
+      "key": "gojinyu",
+      "name": "Gojinyu",
+      "rank": "J",
+      "num": 14,
+      "side": "E",
+      "rikishi_id": 4123
+    },
+    {
+      "key": "ryuho",
+      "name": "Ryuho",
+      "rank": "J",
+      "num": 14,
+      "side": "W",
+      "rikishi_id": 4356
+    },
+    {
+      "key": "omori",
+      "name": "Omori",
+      "rank": "Ms",
+      "num": 1,
+      "side": "E",
+      "rikishi_id": 4394
+    },
+    {
+      "key": "tochimusashi",
+      "name": "Tochimusashi",
+      "rank": "Ms",
+      "num": 1,
+      "side": "W",
+      "rikishi_id": 4065
+    },
+    {
+      "key": "meisei",
+      "name": "Meisei",
+      "rank": "Ms",
+      "num": 2,
+      "side": "E",
+      "rikishi_id": 3337
+    },
+    {
+      "key": "daikisho",
+      "name": "Daikisho",
+      "rank": "Ms",
+      "num": 2,
+      "side": "W",
+      "rikishi_id": 3917
+    },
+    {
+      "key": "fudoho",
+      "name": "Fudoho",
+      "rank": "Ms",
+      "num": 3,
+      "side": "E",
+      "rikishi_id": 4376
+    },
+    {
+      "key": "ryusho",
+      "name": "Ryusho",
+      "rank": "Ms",
+      "num": 3,
+      "side": "W",
+      "rikishi_id": 4353
+    },
+    {
+      "key": "tenshoyama",
+      "name": "Tenshoyama",
+      "rank": "Ms",
+      "num": 4,
+      "side": "E",
+      "rikishi_id": 4357
+    },
+    {
+      "key": "mita",
+      "name": "Mita",
+      "rank": "Ms",
+      "num": 4,
+      "side": "W",
+      "rikishi_id": 4289
+    },
+    {
+      "key": "nishikigi",
+      "name": "Nishikigi",
+      "rank": "Ms",
+      "num": 5,
+      "side": "E",
+      "rikishi_id": 2892
+    },
+    {
+      "key": "himukamaru",
+      "name": "Himukamaru",
+      "rank": "Ms",
+      "num": 5,
+      "side": "W",
+      "rikishi_id": 4186
+    },
+    {
+      "key": "tochitaikai",
+      "name": "Tochitaikai",
+      "rank": "Ms",
+      "num": 6,
+      "side": "E",
+      "rikishi_id": 3839
+    },
+    {
+      "key": "hatsuyama",
+      "name": "Hatsuyama",
+      "rank": "Ms",
+      "num": 6,
+      "side": "W",
+      "rikishi_id": 4124
+    },
+    {
+      "key": "gyotoku",
+      "name": "Gyotoku",
+      "rank": "Ms",
+      "num": 7,
+      "side": "E",
+      "rikishi_id": 4345
+    },
+    {
+      "key": "kobayashi",
+      "name": "Kobayashi",
+      "rank": "Ms",
+      "num": 7,
+      "side": "W",
+      "rikishi_id": 4188
+    },
+    {
+      "key": "tatsubayama",
+      "name": "Tatsubayama",
+      "rank": "Ms",
+      "num": 8,
+      "side": "E",
+      "rikishi_id": 4342
+    },
+    {
+      "key": "asanotsuru",
+      "name": "Asanotsuru",
+      "rank": "Ms",
+      "num": 8,
+      "side": "W",
+      "rikishi_id": 4090
+    },
+    {
+      "key": "shirokuma",
+      "name": "Shirokuma",
+      "rank": "Ms",
+      "num": 9,
+      "side": "E",
+      "rikishi_id": 4164
+    },
+    {
+      "key": "daikosho",
+      "name": "Daikosho",
+      "rank": "Ms",
+      "num": 9,
+      "side": "W",
+      "rikishi_id": 4249
+    },
+    {
+      "key": "haruyama",
+      "name": "Haruyama",
+      "rank": "Ms",
+      "num": 10,
+      "side": "E",
+      "rikishi_id": 4223
+    },
+    {
+      "key": "hokutenkai",
+      "name": "Hokutenkai",
+      "rank": "Ms",
+      "num": 10,
+      "side": "W",
+      "rikishi_id": 3976
+    },
+    {
+      "key": "inami",
+      "name": "Inami",
+      "rank": "Ms",
+      "num": 11,
+      "side": "E",
+      "rikishi_id": 4242
+    },
+    {
+      "key": "koseiryu",
+      "name": "Koseiryu",
+      "rank": "Ms",
+      "num": 11,
+      "side": "W",
+      "rikishi_id": 4338
+    },
+    {
+      "key": "hanahibiki",
+      "name": "Hanahibiki",
+      "rank": "Ms",
+      "num": 12,
+      "side": "E",
+      "rikishi_id": 4347
+    },
+    {
+      "key": "kotokuzan",
+      "name": "Kotokuzan",
+      "rank": "Ms",
+      "num": 12,
+      "side": "W",
+      "rikishi_id": 3218
+    },
+    {
+      "key": "shiroma",
+      "name": "Shiroma",
+      "rank": "Ms",
+      "num": 13,
+      "side": "E",
+      "rikishi_id": 4224
+    },
+    {
+      "key": "fujitensei",
+      "name": "Fujitensei",
+      "rank": "Ms",
+      "num": 13,
+      "side": "W",
+      "rikishi_id": 4337
+    },
+    {
+      "key": "kurohimeyama",
+      "name": "Kurohimeyama",
+      "rank": "Ms",
+      "num": 14,
+      "side": "E",
+      "rikishi_id": 3906
+    },
+    {
+      "key": "okaryu",
+      "name": "Okaryu",
+      "rank": "Ms",
+      "num": 14,
+      "side": "W",
+      "rikishi_id": 4275
+    },
+    {
+      "key": "daimasakari",
+      "name": "Daimasakari",
+      "rank": "Ms",
+      "num": 15,
+      "side": "E",
+      "rikishi_id": 4240
+    },
+    {
+      "key": "wakamiyabi",
+      "name": "Wakamiyabi",
+      "rank": "Ms",
+      "num": 15,
+      "side": "W",
+      "rikishi_id": 4127
+    }
+  ]
+}
